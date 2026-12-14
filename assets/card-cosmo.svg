@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 190" width="580" height="190" role="img" aria-label="Cosmo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f0e0d"/><stop offset="1" stop-color="#191715"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a7248" stop-opacity="0"/><stop offset="0.5" stop-color="#b99a66"/><stop offset="1" stop-color="#8a7248" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="stone" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.004 0.009" numOctaves="4" seed="8"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.80  0 0 0 0 0.74  0 0 0 0 0.64  1.5 0 0 0 -0.55"/>
+    </filter>
+    <filter id="veins" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.0030 0.0070" numOctaves="5" seed="15"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.79  0 0 0 0 0.69  0 0 0 0 0.52  1 0 0 0 0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 0 0 0 0 0 0 0 0.12 0.9 0.12 0 0 0 0 0 0 0 0 0"/></feComponentTransfer>
+    </filter>
+    <radialGradient id="shade" cx="0.5" cy="0.5" r="0.75">
+      <stop offset="0" stop-color="#0f0e0d" stop-opacity="0.82"/><stop offset="1" stop-color="#0f0e0d" stop-opacity="0.15"/>
+    </radialGradient>
+    <clipPath id="clip"><rect width="580" height="190" rx="8"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="580" height="190" fill="url(#bg)"/>
+    <rect width="580" height="190" filter="url(#stone)" opacity="0.10"/>
+    <rect width="580" height="190" filter="url(#veins)" opacity="0.30"/>
+    <rect width="580" height="190" fill="url(#shade)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="579" height="189" rx="8" fill="none" stroke="#34302a"/>
+  <text x="30" y="50" font-family="Georgia,'Times New Roman',serif" font-size="25" letter-spacing="0.8" fill="#f2ece1">Cosmo</text>
+  <rect x="30" y="66" width="44" height="1.5" fill="#b99a66"/>
+  <text x="30" y="98" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15.5" fill="#b3aa9c">Asistente personal con IA para escritorio: voz,</text><text x="30" y="122" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15.5" fill="#b3aa9c">app Android, API propia y hardware.</text>
+  <text x="30" y="166" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.2" fill="#8a7248">ELECTRON · NODE.JS · TYPESCRIPT · CLAUDE</text>
+</svg>

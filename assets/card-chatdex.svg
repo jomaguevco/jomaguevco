@@ -1,72 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 200" width="580" height="200" role="img" aria-label="ChatDex">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 190" width="580" height="190" role="img" aria-label="ChatDex">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b0705"/><stop offset="0.55" stop-color="#1a0f0a"/><stop offset="1" stop-color="#120608"/>
+      <stop offset="0" stop-color="#0f0e0d"/><stop offset="1" stop-color="#191715"/>
     </linearGradient>
-    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ffd166"/><stop offset="0.45" stop-color="#ff6a00"/><stop offset="1" stop-color="#ff2e88"/>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a7248" stop-opacity="0"/><stop offset="0.5" stop-color="#b99a66"/><stop offset="1" stop-color="#8a7248" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="neonV" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#fffaf0"/><stop offset="0.6" stop-color="#ffe2a8"/><stop offset="1" stop-color="#ffb347"/>
-    </linearGradient>
-    <radialGradient id="shade" cx="0.5" cy="0.5" r="0.62" gradientTransform="translate(0.5 0.5) scale(1 0.62) translate(-0.5 -0.5)">
-      <stop offset="0" stop-color="#070403" stop-opacity="0.88"/><stop offset="0.7" stop-color="#070403" stop-opacity="0.55"/><stop offset="1" stop-color="#070403" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="halo1" cx="0.18" cy="0.2" r="0.6">
-      <stop offset="0" stop-color="#ff6a00" stop-opacity="0.26"/><stop offset="1" stop-color="#ff6a00" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="halo2" cx="0.88" cy="0.9" r="0.6">
-      <stop offset="0" stop-color="#ff2e88" stop-opacity="0.24"/><stop offset="1" stop-color="#ff2e88" stop-opacity="0"/>
-    </radialGradient>
-    <!-- mármol: nube tenue + vetas finas (curvas de nivel del ruido) -->
-    <filter id="marble" x="0" y="0" width="100%" height="100%">
+    <filter id="stone" x="0" y="0" width="100%" height="100%">
       <feTurbulence type="fractalNoise" baseFrequency="0.004 0.009" numOctaves="4" seed="11"/>
-      <feColorMatrix type="matrix" values="0 0 0 0 0.97  0 0 0 0 0.80  0 0 0 0 0.62  1.6 0 0 0 -0.55"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.80  0 0 0 0 0.74  0 0 0 0 0.64  1.5 0 0 0 -0.55"/>
     </filter>
     <filter id="veins" x="0" y="0" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.0032 0.0075" numOctaves="5" seed="18"/>
-      <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.80  0 0 0 0 0.46  1 0 0 0 0"/>
-      <feComponentTransfer><feFuncA type="table" tableValues="0 0 0 0 0 0 0 0 0.15 1 0.15 0 0 0 0 0 0 0 0 0"/></feComponentTransfer>
+      <feTurbulence type="fractalNoise" baseFrequency="0.0030 0.0070" numOctaves="5" seed="18"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.79  0 0 0 0 0.69  0 0 0 0 0.52  1 0 0 0 0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 0 0 0 0 0 0 0 0.12 0.9 0.12 0 0 0 0 0 0 0 0 0"/></feComponentTransfer>
     </filter>
-    <filter id="veins2" x="0" y="0" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.0026 0.006" numOctaves="5" seed="32"/>
-      <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.22  0 0 0 0 0.50  0 1 0 0 0"/>
-      <feComponentTransfer><feFuncA type="table" tableValues="0 0 0 0 0 0 0 0 0 0 0.1 0.9 0.1 0 0 0 0 0 0 0 0 0"/></feComponentTransfer>
-    </filter>
-    <filter id="glow" x="-20%" y="-80%" width="140%" height="260%">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="a1"/>
-      <feFlood flood-color="#ff6a00" flood-opacity="0.85"/><feComposite in2="a1" operator="in" result="g1"/>
-      <feGaussianBlur in="SourceAlpha" stdDeviation="4" result="a2"/>
-      <feFlood flood-color="#ff8a1f" flood-opacity="1"/><feComposite in2="a2" operator="in" result="g2"/>
-      <feMerge><feMergeNode in="g1"/><feMergeNode in="g2"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <filter id="soft" x="-20%" y="-200%" width="140%" height="500%">
-      <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <clipPath id="clip"><rect width="580" height="200" rx="18"/></clipPath>
+    <radialGradient id="shade" cx="0.5" cy="0.5" r="0.75">
+      <stop offset="0" stop-color="#0f0e0d" stop-opacity="0.82"/><stop offset="1" stop-color="#0f0e0d" stop-opacity="0.15"/>
+    </radialGradient>
+    <clipPath id="clip"><rect width="580" height="190" rx="8"/></clipPath>
   </defs>
-  <style>
-    .t{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;font-weight:800;letter-spacing:6px}
-    .s{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;font-weight:400;letter-spacing:1.5px}
-    .m{font-family:'Cascadia Code','SFMono-Regular',Consolas,monospace;letter-spacing:3px}
-    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.82}}
-    @keyframes run{to{stroke-dashoffset:-520}}
-    .p{animation:pulse 3.2s ease-in-out infinite}
-    .r{stroke-dasharray:90 430;animation:run 6s linear infinite}
-  </style>
   <g clip-path="url(#clip)">
-    <rect width="580" height="200" fill="url(#bg)"/>
-    <rect width="580" height="200" filter="url(#marble)" opacity="0.16"/>
-    <rect width="580" height="200" filter="url(#veins)" opacity="0.62"/>
-    <rect width="580" height="200" filter="url(#veins2)" opacity="0.42"/>
-    <rect width="580" height="200" fill="url(#shade)"/>
-    <rect width="580" height="200" fill="url(#halo1)"/>
-    <rect width="580" height="200" fill="url(#halo2)"/>
+    <rect width="580" height="190" fill="url(#bg)"/>
+    <rect width="580" height="190" filter="url(#stone)" opacity="0.10"/>
+    <rect width="580" height="190" filter="url(#veins)" opacity="0.30"/>
+    <rect width="580" height="190" fill="url(#shade)"/>
   </g>
-  <rect x="1.5" y="1.5" width="577" height="197" rx="17" fill="none" stroke="url(#neon)" stroke-width="2" filter="url(#soft)" opacity="0.95"/>
-  <circle cx="34" cy="44" r="6" fill="#ff6a00" filter="url(#soft)" class="p"/>
-  <text x="52" y="53" class="t" font-size="26" fill="url(#neonV)" filter="url(#soft)" style="letter-spacing:2px">ChatDex</text>
-  <line x1="30" y1="68" x2="550" y2="68" stroke="url(#neon)" stroke-width="1.5" opacity="0.8"/>
-  <text x="30" y="98" class="s" font-size="16" fill="#f7e7d3" opacity="0.92">Chatbot de WhatsApp con voz que toma pedidos</text><text x="30" y="122" class="s" font-size="16" fill="#f7e7d3" opacity="0.92">y los registra en el sistema de ventas Kardex.</text>
-  <text x="30" y="176" class="m" font-size="12.5" fill="#ffb347" style="letter-spacing:1.5px">NODE.JS · WHISPER · BAILEYS · MYSQL</text>
+  <rect x="0.5" y="0.5" width="579" height="189" rx="8" fill="none" stroke="#34302a"/>
+  <text x="30" y="50" font-family="Georgia,'Times New Roman',serif" font-size="25" letter-spacing="0.8" fill="#f2ece1">ChatDex</text>
+  <rect x="30" y="66" width="44" height="1.5" fill="#b99a66"/>
+  <text x="30" y="98" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15.5" fill="#b3aa9c">Chatbot de WhatsApp con voz que toma pedidos</text><text x="30" y="122" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15.5" fill="#b3aa9c">y los registra en el sistema de ventas.</text>
+  <text x="30" y="166" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.2" fill="#8a7248">NODE.JS · WHISPER · MYSQL</text>
 </svg>
